@@ -10,7 +10,7 @@ func rollDice() int {
 }
 
 func main() {
-	fmt.Println("Welcome to Dice Roller")
+	fmt.Println("Welcome to my  Dice Roller")
 
 	for i := 1; i <= 5; i++ {
 		fmt.Println()
